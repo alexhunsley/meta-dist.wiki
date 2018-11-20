@@ -4,7 +4,7 @@ As [pointed out](https://stackoverflow.com/questions/33628825/how-to-scrape-the-
 
 ## Libraries for accessing wikipedia API
 
-* [Wikipedia-API](https://github.com/martin-majlis/Wikipedia-API) project - abandoned, it can't fetch links from category pages
+* ~~[Wikipedia-API](https://github.com/martin-majlis/Wikipedia-API) project~~ - abandoned, it can't fetch links from category pages
 * [wikipediaapi](https://github.com/martin-majlis/Wikipedia-API) -- having trouble getting it to output categorymembers (get an empty list)
 
 # General note on using APIs/scrapers
