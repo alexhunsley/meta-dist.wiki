@@ -4,6 +4,8 @@ As [pointed out](https://stackoverflow.com/questions/33628825/how-to-scrape-the-
 
 ~~I'm investigating [Wikipedia-API](https://github.com/martin-majlis/Wikipedia-API) project~~ - Abandoned, it can't fetch links from category pages
 
+Looking at wikipediaapi. Having trouble getting it to output categorymembers (get an empty list).
+
 # General note on using APIs/scrapers
 
 When investigating an API or scraper, use interactive python session (run 'python' and enter commands!) instead of a python script, as that way you'll hit the data source a lot less!
